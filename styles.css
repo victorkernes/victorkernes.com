@@ -42,6 +42,16 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin: 0;
+}
+
 .letter {
     max-width: 640px;
     margin: 0 auto;
@@ -111,4 +121,41 @@ body {
     .letter {
         padding: 1rem;
     }
+}
+
+.stores {
+    margin-top: 2rem;
+}
+
+.stores h3 {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 1.5rem 0 0.5rem 0;
+    color: var(--text-color);
+}
+
+.stores ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem 0;
+}
+
+.stores li {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.stores li:not(:last-child) {
+    margin-bottom: 0.25rem;
+}
+
+.stores .link {
+    color: var(--link-color);
+    text-decoration: none;
+    border-bottom: 1px solid var(--link-underline-color);
+    transition: border-color 0.2s ease;
+}
+
+.stores .link:hover {
+    border-color: var(--link-color);
 }
