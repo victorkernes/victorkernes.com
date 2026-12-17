@@ -175,6 +175,26 @@ li {
     color: var(--secondary-text);
 }
 
+.links-socials {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+    margin-left: -0.5rem;
+}
+
+.links-socials a {
+    display: flex;
+    padding: 0.5rem;
+    color: var(--link-color);
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+.links-socials a:hover,
+.links-socials a:focus-visible {
+    opacity: 1;
+}
+
 .links-list {
     display: flex;
     flex-direction: column;
