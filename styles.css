@@ -162,9 +162,9 @@ li {
 
 /* Links page (/links) */
 .links-page {
-    max-width: 480px;
+    max-width: 640px;
     margin: 0 auto;
-    padding: 4rem 0 2rem;
+    padding: 10rem 3rem;
 }
 
 .links-header {
@@ -222,6 +222,6 @@ li {
 
 @media (max-width: 768px) {
     .links-page {
-        padding: 2rem 0 1rem;
+        padding: 1rem;
     }
 }
