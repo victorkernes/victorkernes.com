@@ -245,3 +245,532 @@ li {
         padding: 1rem;
     }
 }
+
+/* Homepage — styled after the Work Samples deck */
+/* Victor Serif by KOMETA Typefaces (trial, non-commercial use with attribution).
+   Served unmodified, as the EULA does not allow converting the files. */
+@font-face {
+    font-family: 'Victor Serif';
+    src: url('fonts/VictorSerifTrial-50Medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist[wght].woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+.home-body {
+    --ink: #111111;
+    --muted: #5f5f5f;
+    --rule: #e6e6e6;
+    --serif: 'Victor Serif', 'Times New Roman', serif;
+    --sans: 'General Sans', 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.55;
+    color: var(--ink);
+    background: #ffffff;
+    color-scheme: light;
+    padding: 0;
+}
+
+.home-body a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(17, 17, 17, 0.35);
+    transition: text-decoration-color 0.2s ease;
+}
+
+.home-body a:hover,
+.home-body a:focus-visible {
+    text-decoration-color: var(--ink);
+}
+
+.home {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 3rem 4rem;
+}
+
+.home-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.75rem 0;
+}
+
+.home-body .home-nav-name {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 1.375rem;
+    text-decoration: none;
+}
+
+.home-nav-links {
+    display: flex;
+    gap: 1.75rem;
+    font-size: 0.9375rem;
+}
+
+.home-body .home-nav-links a {
+    text-decoration: none;
+    color: var(--muted);
+}
+
+.home-body .home-nav-links a:hover {
+    color: var(--ink);
+}
+
+.home-hero {
+    padding: 3.5rem 0 3.5rem;
+    max-width: 760px;
+}
+
+.display {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    line-height: 1;
+    letter-spacing: -0.025em;
+}
+
+.home-role {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(1.375rem, 2.6vw, 1.875rem);
+    margin-top: 0.75rem;
+}
+
+.home-lede {
+    margin-top: 2rem;
+    max-width: 600px;
+    font-size: 1.125rem;
+    color: #333333;
+}
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 2.25rem;
+}
+
+.home-body .button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.5rem 1.25rem;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--ink);
+    text-decoration: none;
+    border: 1px solid #d4d4d4;
+    border-radius: 999px;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.home-body .button:hover,
+.home-body .button:focus-visible {
+    border-color: var(--ink);
+}
+
+.home-body .button-primary {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #ffffff;
+}
+
+.home-body .button-primary:hover,
+.home-body .button-primary:focus-visible {
+    background: #333333;
+}
+
+.home-status {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+    font-size: 0.875rem;
+    color: var(--muted);
+}
+
+.status-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: #1f9d55;
+    flex-shrink: 0;
+}
+
+/* Case studies: one "slide" each */
+.cases {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.case {
+    padding: 3rem 0 5rem;
+    border-top: 1px solid var(--rule);
+}
+
+.case-text {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    grid-template-areas:
+        "name facts"
+        "summary facts"
+        "link facts";
+    grid-template-rows: auto auto 1fr;
+    column-gap: 4rem;
+    margin-top: 2.5rem;
+}
+
+.case-name { grid-area: name; }
+.case-summary { grid-area: summary; max-width: 600px; }
+.case-text .case-facts { grid-area: facts; margin-top: 0.5rem; }
+.case-text .case-link { grid-area: link; align-self: start; justify-self: start; }
+
+.case-name {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.25rem, 4vw, 3.25rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+.case-summary {
+    margin-top: 1.25rem;
+    font-size: 1.1875rem;
+    line-height: 1.5;
+    color: #333333;
+}
+
+.case-facts {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    margin-top: 2rem;
+    font-size: 0.9375rem;
+}
+
+.case-facts dt,
+.label {
+    font-size: 0.6875rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.25rem;
+}
+
+.case-facts dd {
+    color: #333333;
+}
+
+.home-body .case-link {
+    display: inline-block;
+    margin-top: 2rem;
+    font-weight: 500;
+}
+
+.case-media picture {
+    display: block;
+}
+
+.case-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Supporting sections */
+.home-section {
+    padding: 4.5rem 0;
+    border-top: 1px solid var(--rule);
+}
+
+.section-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2rem, 3.4vw, 2.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.strengths {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+}
+
+.strengths p:not(.label) {
+    color: #333333;
+    font-size: 0.9375rem;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 4rem;
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    font-size: 1.0625rem;
+    color: #333333;
+    max-width: 620px;
+}
+
+.about .case-facts {
+    margin-top: 0.75rem;
+}
+
+.home-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.875rem;
+    color: var(--muted);
+}
+
+.home-footer ul {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.home-body .home-footer a {
+    color: var(--muted);
+}
+
+@media (max-width: 900px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .case-text {
+        grid-template-columns: 1fr;
+        grid-template-areas: "name" "summary" "facts" "link";
+        grid-template-rows: auto;
+        margin-top: 1.75rem;
+    }
+
+    .case-text .case-facts {
+        margin-top: 1.75rem;
+    }
+
+    .strengths {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .home {
+        padding: 0 1.25rem 3rem;
+    }
+
+    .home-hero {
+        padding: 3rem 0 3.5rem;
+    }
+
+    .case,
+    .home-section {
+        padding: 3rem 0;
+    }
+
+    .strengths {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+    }
+
+    .home-nav-links {
+        gap: 1.1rem;
+    }
+}
+
+/* Links page (/links) in the new style */
+.home-body .links-page {
+    max-width: 560px;
+    padding: 5rem 1.5rem 4rem;
+}
+
+.links-name {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.home-body .links-name a {
+    text-decoration: none;
+}
+
+.home-body .links-tagline {
+    color: var(--muted);
+    margin-top: 0.5rem;
+}
+
+.home-body .links-socials a {
+    color: var(--ink);
+}
+
+.home-body .link-card {
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 1.1rem 1.35rem;
+    color: var(--ink);
+    text-decoration: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.home-body .link-card:hover,
+.home-body .link-card:focus-visible {
+    border-color: var(--ink);
+    background: #fafafa;
+}
+
+.home-body .link-card-sub {
+    color: var(--muted);
+}
+
+.home-body .links-page .home-footer {
+    margin-top: 3rem;
+}
+
+/* Store guide */
+.guide-header {
+    max-width: 760px;
+    padding: 3.5rem 0 3rem;
+}
+
+.guide-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-top: 1rem;
+}
+
+.guide-lede {
+    margin-top: 1.5rem;
+    max-width: 600px;
+    font-size: 1.125rem;
+    color: #333333;
+}
+
+.cities {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.5rem 2rem;
+    padding: 3rem 0 4.5rem;
+    border-top: 1px solid var(--rule);
+}
+
+.city ul {
+    list-style: none;
+    margin-top: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    font-size: 0.9375rem;
+    color: #333333;
+}
+
+.guide-cta .about {
+    margin-top: 1.25rem;
+}
+
+@media (max-width: 900px) {
+    .cities {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .cities {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Fashion & editorial strip */
+.section-intro {
+    margin-top: 1rem;
+    max-width: 600px;
+    color: #333333;
+}
+
+.editorial {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 2.5rem;
+}
+
+.editorial li {
+    display: flex;
+}
+
+.home-body .editorial-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    width: 100%;
+    padding: 1.4rem;
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.home-body .editorial-card:hover,
+.home-body .editorial-card:focus-visible {
+    border-color: var(--ink);
+    background: #fafafa;
+}
+
+.editorial-card .label {
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+}
+
+.editorial-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 1.5rem;
+    line-height: 1.15;
+}
+
+.editorial-sub {
+    font-size: 0.9375rem;
+    color: var(--muted);
+}
+
+@media (max-width: 900px) {
+    .editorial {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .editorial {
+        grid-template-columns: 1fr;
+    }
+}
