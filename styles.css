@@ -159,3 +159,69 @@ li {
 .stores .link:hover {
     border-color: var(--link-color);
 }
+
+/* Links page (/links) */
+.links-page {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 4rem 0 2rem;
+}
+
+.links-header {
+    margin-bottom: 2rem;
+}
+
+.links-tagline {
+    color: var(--secondary-text);
+}
+
+.links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 4rem;
+    padding: 1rem 1.25rem;
+    color: var(--link-color);
+    text-decoration: none;
+    border: 1px solid var(--link-underline-color);
+    transition: border-color 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.link-card:hover,
+.link-card:focus-visible {
+    border-color: var(--link-color);
+}
+
+.link-card:active {
+    border-color: var(--link-color);
+}
+
+.link-card-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.link-card-title {
+    font-weight: 500;
+}
+
+.link-card-sub {
+    font-size: 0.875rem;
+    color: var(--secondary-text);
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .links-page {
+        padding: 2rem 0 1rem;
+    }
+}
