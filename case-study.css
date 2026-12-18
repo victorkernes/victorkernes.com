@@ -1,0 +1,177 @@
+/* Case study pages (work/hodinkee, work/gradescope).
+   Builds on the .home-body styles in styles.css. */
+
+.cs-header {
+    padding: 3.5rem 0 3rem;
+    border-top: 1px solid var(--ink);
+}
+
+.cs-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(3.5rem, 12vw, 9.5rem);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    margin-top: 1rem;
+}
+
+.cs-header .pull {
+    margin-top: 2rem;
+    max-width: 22ch;
+}
+
+.cs-facts {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.cs-facts > div {
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--rule);
+}
+
+.cs-facts dt {
+    display: block;
+    font-size: 0.6875rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.25rem;
+}
+
+.cs-facts dd {
+    color: var(--body);
+}
+
+.cs-figure {
+    margin: 0 0 1rem;
+}
+
+.cs-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.cs-figure--bleed {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+}
+
+.cs-figure--bleed .caption {
+    padding: 0 var(--edge);
+}
+
+.cs-figure--narrow {
+    width: 62%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cs-section {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+    column-gap: 4rem;
+    padding: 4rem 0;
+    border-top: 1px solid var(--rule);
+}
+
+.cs-section-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+.cs-section-title .label {
+    margin-bottom: 0.75rem;
+    font-family: var(--sans);
+    letter-spacing: 0.08em;
+    color: var(--muted);
+}
+
+.cs-body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    max-width: 620px;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--body);
+}
+
+.cs-body ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-left: 0;
+    list-style: none;
+}
+
+.cs-body li {
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--rule);
+}
+
+.cs-body strong {
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.cs-media-block {
+    padding: 1rem 0 3rem;
+}
+
+.cs-next {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 4rem 0;
+    border-top: 1px solid var(--ink);
+}
+
+.home-body .cs-next-link {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    text-decoration: none;
+}
+
+.home-body .cs-next-link:hover,
+.home-body .cs-next-link:focus-visible {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+}
+
+@media (max-width: 900px) {
+    .cs-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cs-section {
+        grid-template-columns: 1fr;
+        row-gap: 1.5rem;
+        padding: 3rem 0;
+    }
+
+    .cs-figure--narrow {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .cs-facts {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
